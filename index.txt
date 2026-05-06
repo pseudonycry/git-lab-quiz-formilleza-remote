@@ -1,1 +1,6 @@
+part a
+adding 3 additional lines
 hello, im psuedonycry
+
+part c
+adding two additional lines
