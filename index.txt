@@ -6,3 +6,6 @@ part c
 adding two additional lines
 a
 a
+
+Hello Block 2
+Hacking...
